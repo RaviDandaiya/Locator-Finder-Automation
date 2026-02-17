@@ -1,9 +1,7 @@
 {
-    "name": "locator-finder-root",
+    "name": "locator-finder-deployment",
     "version": "1.0.0",
-    "private": true,
     "scripts": {
-        "build": "cd frontend && npm install && npm run build",
-        "install-frontend": "cd frontend && npm install"
+        "build": "cd frontend && npm install && npm run build && cd .. && mkdir -p dist && cp -r frontend/dist/* dist/"
     }
 }
